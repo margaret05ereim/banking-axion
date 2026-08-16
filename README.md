@@ -21,3 +21,5 @@ no servers. no config files. single binary.
 inspired by rocksdb but simpler.
 
 [crates.io](https://crates.io/crates/atls-store) • apache-2.0
+
+# PR Update: 2026-08-16 07:52:23
